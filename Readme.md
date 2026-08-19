@@ -1,20 +1,20 @@
 <div align="center">
 
-# 👋 Hi, I'm Manish Kumar Sah
+# 👋 Hi, I'm AviNandan Yadav
 
 ### 🚀 Full Stack Developer | JavaScript • TypeScript • Python | Cloud & DevOps Enthusiast
 
 <p>
-  <a href="https://www.linkedin.com/in/manish-kumar-sah-917116367/">
+  <a href="https://www.linkedin.com/in/avi-yadav-88bb61382/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:manishsah117618@gmail.com">
+  <a href="mailto:aviy8181@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/Manishsah098">
+  <a href="https://github.com/avinandanyadavcse2025-max">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://leetcode.com/u/manish99999999/">
+  <a href="https://leetcode.com/u/aviyadav4336/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 </p>
@@ -28,7 +28,7 @@
 ## 🧑‍💻 About Me
 
 ```yaml
-name        : "Manish Kumar Sah"
+name        : "AviNandan Yadav"
 role        : "Full Stack Developer"
 focus       : ["Scalable Web Applications", "RESTful APIs", "Cloud Infrastructure"]
 languages   : ["JavaScript (ES6+)", "TypeScript", "Python", "HTML5", "CSS3"]
@@ -98,43 +98,9 @@ I'm a passionate **Full Stack Developer** who loves crafting end-to-end web appl
 
 ---
 
-### ✅ [Login-To-Do-App](https://github.com/Manishsah098/Login-To-Do-app-)
-> A full-featured Android To-Do application with secure user authentication — combining productivity features with a clean, intuitive UI.
-
-- ⚙️ **Tech:** Java, Android SDK, XML Layouts, SQLite / Firebase
-- 🔐 Implemented **secure Login & Registration** with session management
-- 📋 CRUD operations for task management with priority tagging and deadline tracking
-- 🎨 Clean Material Design UI with smooth navigation between activities
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Manishsah098/Login-To-Do-app-)
-
 ---
 
-### ⏱️ [Stop-Watch](https://github.com/Manishsah098/Stop-watch)
-> A precision Android stopwatch app with lap-tracking functionality, built with a focus on accurate time management and smooth UI performance.
-
-- ⚙️ **Tech:** Java, Android SDK, Handler/Runnable threading
-- ⚡ Leveraged **Android threading** (Handler + Runnable) for precise millisecond-level timing
-- 🏁 Supports **lap recording**, reset, and start/stop with persistent state handling
-- 📱 Responsive UI across multiple Android screen sizes
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Manishsah098/Stop-watch)
-
----
-
-### 🔢 [Unit-Converter-App](https://github.com/Manishsah098/Unit-Converter-App)
-> A versatile Android unit conversion utility supporting multiple measurement categories with real-time conversion and an intuitive interface.
-
-- ⚙️ **Tech:** Java, Android SDK, Material UI
-- 🔄 Supports conversion across **Length, Weight, Temperature, Area** and more
-- 💡 Real-time conversion as the user types, with **input validation** for clean UX
-- 🧮 Modular design — easily extendable to add new unit categories
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Manishsah098/Unit-Converter-App)
-
----
-
-> 📌 *More projects on my [GitHub profile →](https://github.com/Manishsah098)*
+> 📌 *More projects on my [GitHub profile →](https://github.com/avinandanyadavcse2025-max)*
 
 ---
 
@@ -155,7 +121,7 @@ I'm a passionate **Full Stack Developer** who loves crafting end-to-end web appl
 ## 🏆 GitHub Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manishsah098&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=avinandanyadavcse2025-max&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </div>
 
 ---
@@ -181,9 +147,9 @@ I'm a passionate **Full Stack Developer** who loves crafting end-to-end web appl
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manish-kumar-sah-917116367/)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manishsah117618@gmail.com)
-[![LeetCode](https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/manish99999999/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]("https://www.linkedin.com/in/avi-yadav-88bb61382/")
+[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviy8181@gmail.com)
+[![LeetCode](https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/aviyadav4336/)
 
 </div>
 
@@ -192,5 +158,5 @@ I'm a passionate **Full Stack Developer** who loves crafting end-to-end web appl
 <div align="center">
   <i>⭐ Star my repositories if you find them useful!</i>
   <br/>
-  <sub>Made with ❤️ by Manish Kumar Sah</sub>
+  <sub>Made with ❤️ by AviNandan Yadav</sub>
 </div>
